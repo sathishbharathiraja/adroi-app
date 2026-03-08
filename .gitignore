@@ -1,0 +1,48 @@
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Build outputs
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Documentation files (remove these before push)
+NETWORK_FIX_SUMMARY.md
+ROBUST_API_SOLUTION.md
+REAL_AI_SETUP.md
+CURRENT_STATUS_ANALYSIS.md
+MISSION_ACCOMPLISHED.md
+QUICK_STATUS_CHECK.md
+FINAL_VICTORY.md
+FINAL_SOLUTION_SUMMARY.md
+PROFESSIONAL_DASHBOARD.md
+502_ERROR_FIXED.md
+502_ERROR_RESOLVED.md
+GITHUB_PUSH_GUIDE.md
+test_api.py
+test_real_ai.py
