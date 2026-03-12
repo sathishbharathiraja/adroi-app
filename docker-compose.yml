@@ -1,0 +1,100 @@
+version: '3.8'
+
+services:
+  # AdROI Backend API
+  backend:
+    build: .
+    container_name: adroi-backend
+    ports:
+      - "7777:7777"
+    environment:
+      - ENVIRONMENT=production
+      - DATABASE_URL=postgresql://adroi_user:${DB_PASSWORD}@postgres:5432/adroi_db
+      - SECRET_KEY=${SECRET_KEY}
+      - API_HOST=0.0.0.0
+      - API_PORT=7777
+      - ALLOWED_ORIGINS=${ALLOWED_ORIGINS}
+      - GOOGLE_ADS_API_KEY=${GOOGLE_ADS_API_KEY}
+      - FACEBOOK_ADS_API_KEY=${FACEBOOK_ADS_API_KEY}
+      - MICROSOFT_ADS_API_KEY=${MICROSOFT_ADS_API_KEY}
+    depends_on:
+      - postgres
+      - redis
+    volumes:
+      - ./logs:/app/logs
+      - ./models:/app/models
+      - ./data:/app/data
+    restart: unless-stopped
+    networks:
+      - adroi-network
+
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: adroi-postgres
+    environment:
+      - POSTGRES_DB=adroi_db
+      - POSTGRES_USER=adroi_user
+      - POSTGRES_PASSWORD=${DB_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+    networks:
+      - adroi-network
+
+  # Redis Cache
+  redis:
+    image: redis:7-alpine
+    container_name: adroi-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    networks:
+      - adroi-network
+
+  # Nginx Reverse Proxy
+  nginx:
+    image: nginx:alpine
+    container_name: adroi-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+      - ./nginx/ssl:/etc/nginx/ssl
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - adroi-network
+
+  # Frontend (for development, in production use static files served by nginx)
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: adroi-frontend
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://localhost:7777
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - adroi-network
+    profiles:
+      - development
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  adroi-network:
+    driver: bridge

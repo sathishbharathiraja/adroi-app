@@ -4,16 +4,16 @@ export const API_CONFIG = {
   getApiUrl: () => {
     const envUrl = import.meta.env.VITE_API_BASE_URL;
     console.log('Environment API URL:', envUrl);
-    return envUrl || 'http://localhost:8081';
+    return envUrl || 'http://localhost:8004';
   },
   
   // Fallback URLs for different environments
   fallbackUrls: [
-    'http://localhost:8081',
-    'http://127.0.0.1:8081',
-    'http://192.168.122.1:8081',
-    'http://192.168.80.1:8081',
-    'http://10.210.4.97:8081'
+    'http://localhost:8004',
+    'http://127.0.0.1:8004',
+    'http://192.168.122.1:8004',
+    'http://192.168.80.1:8004',
+    'http://10.210.4.97:8004'
   ],
   
   // Browser preview special handling

@@ -1,101 +1,101 @@
-ad_id,keyword,budget,cpc,clicks,conversions,revenue,spend,roi
-AD_0001,Digital Marketing,3701.98,1.43,2370,333,120872.03,3389.1,3466.49
-AD_0002,SaaS Platform,704.58,3.23,168,6,1650.6,542.64,204.18
-AD_0003,Machine Learning,4438.28,8.42,453,44,14426.29,3814.26,278.22
-AD_0004,Automation Software,3851.55,2.98,322,71,30871.68,959.56,3117.27
-AD_0005,Automation Software,1293.93,3.05,393,83,36526.92,1198.65,2947.34
-AD_0006,Cloud Computing,2192.12,3.25,326,19,9129.91,1059.5,761.72
-AD_0007,Data Analytics,1712.62,9.96,56,6,2738.77,557.76,391.03
-AD_0008,Cloud Computing,1826.69,5.82,76,10,571.32,442.32,29.16
-AD_0009,Tech Solutions,2762.53,5.44,114,28,7245.9,620.16,1068.39
-AD_0010,AI Tools,684.24,5.21,74,14,2138.38,385.54,454.65
-AD_0011,Digital Marketing,3930.77,5.46,655,102,21615.22,3576.3,504.4
-AD_0012,Cloud Computing,4870.59,0.86,600,2,791.21,516.0,53.34
-AD_0013,Automation Software,4952.76,9.66,276,10,1802.8,2666.16,-32.38
-AD_0014,Data Analytics,3044.71,3.2,910,192,57049.16,2912.0,1859.11
-AD_0015,Automation Software,4423.81,3.3,261,35,12253.87,861.3,1322.72
-AD_0016,Cloud Computing,1710.14,8.98,114,29,8156.07,1023.72,696.71
-AD_0017,SaaS Platform,4814.62,2.16,2063,133,9091.08,4456.08,104.02
-AD_0018,Machine Learning,2207.28,1.43,682,158,55581.5,975.26,5599.15
-AD_0019,Machine Learning,2566.18,6.06,347,32,10220.47,2102.82,386.04
-AD_0020,AI Tools,3444.52,0.59,5648,695,145048.39,3332.32,4252.77
-AD_0021,Data Analytics,213.7,5.36,19,2,439.71,101.84,331.77
-AD_0022,SaaS Platform,1945.41,4.65,204,5,730.6,948.6,-22.98
-AD_0023,Automation Software,4849.14,0.77,6088,116,5810.4,4687.76,23.95
-AD_0024,Digital Marketing,3238.26,4.15,12,0,0.0,49.8,-100.0
-AD_0025,Cloud Computing,2549.74,3.45,521,37,12676.43,1797.45,605.25
-AD_0026,SaaS Platform,4952.59,1.88,1684,94,26627.33,3165.92,741.06
-AD_0027,Machine Learning,1770.25,7.49,145,36,8559.03,1086.05,688.09
-AD_0028,Tech Solutions,1909.41,4.65,176,37,6033.72,818.4,637.26
-AD_0029,Data Analytics,2268.48,2.91,357,104,14312.51,1038.87,1277.7
-AD_0030,Tech Solutions,2048.98,6.52,135,21,9979.1,880.2,1033.73
-AD_0031,SaaS Platform,977.27,1.37,308,86,22168.34,421.96,5153.66
-AD_0032,AI Tools,124.86,1.36,58,0,0.0,78.88,-100.0
-AD_0033,SaaS Platform,4902.18,0.8,2809,218,67596.76,2247.2,2908.04
-AD_0034,AI Tools,2005.69,8.1,112,8,2951.1,907.2,225.3
-AD_0035,Data Analytics,4079.12,3.52,1084,135,46751.67,3815.68,1125.25
-AD_0036,SaaS Platform,3706.45,8.27,407,11,4631.81,3365.89,37.61
-AD_0037,Machine Learning,769.63,1.7,365,65,12946.04,620.5,1986.39
-AD_0038,Digital Marketing,1693.72,5.36,115,3,1087.42,616.4,76.41
-AD_0039,Automation Software,1279.12,8.19,40,3,807.4,327.6,146.46
-AD_0040,Automation Software,3866.88,8.7,400,66,30597.33,3480.0,779.23
-AD_0041,AI Tools,3570.82,8.07,217,31,6572.56,1751.19,275.32
-AD_0042,Digital Marketing,2985.33,2.92,1017,53,12565.1,2969.64,323.12
-AD_0043,AI Tools,3376.59,5.71,591,20,8942.87,3374.61,165.0
-AD_0044,AI Tools,571.75,4.65,96,19,8628.87,446.4,1832.99
-AD_0045,Automation Software,747.52,4.57,50,8,944.11,228.5,313.18
-AD_0046,Digital Marketing,3454.78,3.32,567,52,18872.98,1882.44,902.58
-AD_0047,Digital Marketing,2005.26,6.32,72,5,1891.22,455.04,315.62
-AD_0048,Automation Software,909.7,4.45,44,4,1224.76,195.8,525.52
-AD_0049,AI Tools,1272.01,1.21,48,6,1419.74,58.08,2344.46
-AD_0050,AI Tools,4921.35,6.66,601,47,11751.88,4002.66,193.6
-AD_0051,AI Tools,1835.82,1.42,585,28,2482.35,830.7,198.83
-AD_0052,Tech Solutions,2036.51,5.89,241,14,2579.39,1419.49,81.71
-AD_0053,Data Analytics,4676.06,2.47,1145,58,12810.28,2828.15,352.96
-AD_0054,Digital Marketing,3551.21,1.9,1053,76,17226.57,2000.7,761.03
-AD_0055,Machine Learning,4992.38,8.7,228,50,15068.37,1983.6,659.65
-AD_0056,Tech Solutions,4971.01,6.1,393,78,33254.97,2397.3,1287.18
-AD_0057,Machine Learning,4495.14,5.14,391,103,22435.89,2009.74,1016.36
-AD_0058,Automation Software,3725.68,2.42,1487,33,15282.02,3598.54,324.67
-AD_0059,SaaS Platform,1053.27,3.35,173,48,11988.0,579.55,1968.5
-AD_0060,AI Tools,3474.56,1.88,678,128,7093.89,1274.64,456.54
-AD_0061,Data Analytics,3873.55,2.66,1183,50,23086.99,3146.78,633.67
-AD_0062,Cloud Computing,1396.25,1.1,406,70,29535.6,446.6,6513.43
-AD_0063,Automation Software,3330.19,8.06,33,6,2363.14,265.98,788.47
-AD_0064,Cloud Computing,4030.38,6.29,412,101,39339.12,2591.48,1418.02
-AD_0065,Cloud Computing,3998.91,9.16,10,2,620.09,91.6,576.95
-AD_0066,AI Tools,2654.15,3.14,677,151,66702.22,2125.78,3037.78
-AD_0067,Digital Marketing,3514.06,7.02,453,66,6539.71,3180.06,105.65
-AD_0068,Cloud Computing,685.98,9.89,48,11,2324.05,474.72,389.56
-AD_0069,AI Tools,1212.64,3.78,133,1,216.18,502.74,-57.0
-AD_0070,Automation Software,951.97,4.67,108,3,479.92,504.36,-4.85
-AD_0071,Automation Software,4714.74,2.95,1147,330,84360.48,3383.65,2393.18
-AD_0072,Cloud Computing,903.82,1.49,277,13,968.44,412.73,134.64
-AD_0073,AI Tools,1737.65,5.44,312,63,19901.41,1697.28,1072.55
-AD_0074,Automation Software,4752.96,4.61,834,200,77287.57,3844.74,1910.22
-AD_0075,SaaS Platform,399.5,9.3,35,4,1700.24,325.5,422.35
-AD_0076,Tech Solutions,1153.69,5.03,179,24,3226.3,900.37,258.33
-AD_0077,Tech Solutions,3697.57,4.15,716,97,47583.97,2971.4,1501.4
-AD_0078,Automation Software,960.23,5.25,142,1,258.33,745.5,-65.35
-AD_0079,SaaS Platform,2910.34,6.04,247,65,13386.82,1491.88,797.31
-AD_0080,Cloud Computing,540.04,7.09,59,6,429.85,418.31,2.76
-AD_0081,Cloud Computing,3679.24,3.23,659,57,7949.7,2128.57,273.48
-AD_0082,Cloud Computing,1506.66,5.76,187,19,9314.34,1077.12,764.74
-AD_0083,Digital Marketing,1148.37,9.4,59,3,951.09,554.6,71.49
-AD_0084,Digital Marketing,3166.07,5.1,575,39,8825.89,2932.5,200.97
-AD_0085,Machine Learning,1497.44,1.35,1032,17,5679.09,1393.2,307.63
-AD_0086,Digital Marketing,3861.23,1.85,1319,91,21799.81,2440.15,793.38
-AD_0087,SaaS Platform,3274.63,4.97,82,0,0.0,407.54,-100.0
-AD_0088,Tech Solutions,770.12,3.12,126,17,5620.4,393.12,1329.69
-AD_0089,Tech Solutions,4368.62,6.17,681,62,15689.67,4201.77,273.41
-AD_0090,AI Tools,2062.51,9.42,63,14,5122.84,593.46,763.22
-AD_0091,Digital Marketing,1288.57,5.81,121,29,5358.76,703.01,662.26
-AD_0092,Data Analytics,4512.3,2.91,794,31,14984.34,2310.54,548.52
-AD_0093,Digital Marketing,4520.39,6.4,96,23,3948.54,614.4,542.67
-AD_0094,Tech Solutions,1571.6,7.79,159,21,9077.6,1238.61,632.89
-AD_0095,Machine Learning,4209.42,6.67,307,53,13360.46,2047.69,552.46
-AD_0096,Machine Learning,854.91,9.93,33,0,0.0,327.69,-100.0
-AD_0097,Digital Marketing,4761.59,7.51,584,137,53856.31,4385.84,1127.96
-AD_0098,Machine Learning,939.56,8.43,38,1,340.36,320.34,6.25
-AD_0099,AI Tools,1923.94,6.59,77,6,1137.6,507.43,124.19
-AD_0100,Automation Software,1700.57,0.64,2625,684,82851.6,1680.0,4831.64
+campaign_id,date,product,campaign_type,target_audience,keyword,intent_category,impressions,clicks,conversions,cpc,spend,revenue,profit,roi,ctr,cvr
+CAM_001,2026-01-08,Marketing Tools,Display Ads,E-commerce,best price,High-Intent,26908,1991,292,6.14,12224.74,39289.15,27064.41,321.39,0.074,0.1469
+CAM_002,2025-12-13,Email Marketing,Native Ads,Small Business,clearance sale,High-Intent,23699,1516,273,11.71,17752.36,110526.48,92774.12,622.6,0.064,0.1806
+CAM_003,2026-01-07,Analytics Dashboard,Video Ads,E-commerce,best practices,Low-Intent,7326,275,6,5.2,1430.0,2058.54,628.54,143.95,0.0375,0.0251
+CAM_004,2026-02-02,Email Marketing,Display Ads,Marketing Agencies,limited time,High-Intent,6165,204,8,8.01,1634.04,3711.49,2077.45,227.14,0.0331,0.0425
+CAM_005,2026-01-23,Marketing Tools,Social Ads,Tech Companies,product details,Low-Intent,21468,812,44,0.88,714.56,8978.24,8263.68,1256.47,0.0378,0.0549
+CAM_006,2026-02-20,Marketing Tools,Native Ads,Marketing Agencies,guaranteed,High-Intent,9678,130,6,10.85,1410.5,1364.77,-45.73,96.76,0.0134,0.0511
+CAM_007,2025-12-31,Content Management,Social Ads,Retail,professional service,High-Intent,6514,374,62,6.66,2490.84,4161.22,1670.38,167.06,0.0574,0.1664
+CAM_008,2025-12-27,AI Software,Display Ads,B2C,instant delivery,High-Intent,15861,1236,220,5.24,6476.64,16830.53,10353.89,259.87,0.0779,0.1781
+CAM_009,2025-12-22,Project Management,Native Ads,E-commerce,product details,Low-Intent,31026,1940,29,1.3,2522.0,7009.53,4487.53,277.94,0.0625,0.0153
+CAM_010,2026-01-26,Project Management,Social Ads,B2B,specifications,Low-Intent,20422,907,54,1.92,1741.44,11179.95,9438.51,641.99,0.0444,0.06
+CAM_011,2025-12-29,AI Software,Native Ads,Small Business,sale items,High-Intent,12578,843,84,11.92,10048.56,24374.14,14325.58,242.56,0.067,0.1
+CAM_012,2026-01-15,Sales Automation,Video Ads,E-commerce,order today,High-Intent,53739,1146,86,8.46,9695.16,20537.58,10842.42,211.83,0.0213,0.0752
+CAM_013,2025-12-19,Marketing Tools,Video Ads,Retail,sale items,High-Intent,80595,1328,101,6.53,8671.84,5599.69,-3072.15,64.57,0.0165,0.0766
+CAM_014,2026-02-02,Sales Automation,Video Ads,SaaS Companies,best practices,Low-Intent,192946,1939,107,1.91,3703.49,18944.23,15240.74,511.52,0.01,0.0554
+CAM_015,2026-01-25,CRM System,Social Ads,SaaS Companies,product details,Low-Intent,8107,493,16,5.36,2642.48,7366.23,4723.75,278.76,0.0608,0.0331
+CAM_016,2026-01-05,Social Media Tool,Search Ads,B2C,discount offer,High-Intent,27223,842,159,0.89,749.38,32542.76,31793.38,4342.62,0.0309,0.1895
+CAM_017,2026-03-06,Sales Automation,Search Ads,Retail,tips and tricks,Low-Intent,3980,121,8,3.46,418.66,3042.84,2624.18,726.8,0.0304,0.0671
+CAM_018,2026-01-19,Social Media Tool,Display Ads,Retail,examples,Low-Intent,61570,1509,96,2.98,4496.82,33467.12,28970.3,744.24,0.0245,0.0638
+CAM_019,2025-12-31,SEO Software,Social Ads,Marketing Agencies,information,Low-Intent,28613,1925,45,0.57,1097.25,6622.55,5525.3,603.56,0.0673,0.0235
+CAM_020,2025-12-11,Project Management,Display Ads,Enterprise,user guide,Low-Intent,10022,408,19,0.76,310.08,1500.21,1190.13,483.81,0.0407,0.0468
+CAM_021,2026-03-06,Marketing Tools,Native Ads,SaaS Companies,best price,High-Intent,20484,1213,281,4.19,5082.47,38600.59,33518.12,759.48,0.0592,0.2321
+CAM_022,2025-12-31,Project Management,Display Ads,Startups,information,Low-Intent,23341,1357,83,2.13,2890.41,7908.17,5017.76,273.6,0.0581,0.0618
+CAM_023,2026-02-26,Social Media Tool,Social Ads,Enterprise,compare prices,Low-Intent,60635,1464,84,2.52,3689.28,8452.95,4763.67,229.12,0.0241,0.0575
+CAM_024,2026-01-31,Sales Automation,Native Ads,Tech Companies,information,Low-Intent,92371,1023,37,0.89,910.47,16447.67,15537.2,1806.5,0.0111,0.0368
+CAM_025,2026-02-15,Email Marketing,Social Ads,Enterprise,buy now,High-Intent,21963,979,159,11.93,11679.47,13669.4,1989.93,117.04,0.0446,0.1634
+CAM_026,2026-01-18,Analytics Dashboard,Display Ads,B2C,best practices,Low-Intent,30454,468,6,2.21,1034.28,2744.85,1710.57,265.39,0.0154,0.0145
+CAM_027,2026-01-26,Analytics Dashboard,Video Ads,E-commerce,tips and tricks,Low-Intent,40390,1088,53,0.99,1077.12,2831.99,1754.87,262.92,0.0269,0.0489
+CAM_028,2026-02-04,CRM System,Search Ads,Marketing Agencies,money back,High-Intent,1754,118,12,6.17,728.06,1105.1,377.04,151.79,0.0673,0.1095
+CAM_029,2026-02-19,Analytics Dashboard,Native Ads,B2C,information,Low-Intent,6006,240,10,3.11,746.4,3177.15,2430.75,425.66,0.04,0.0443
+CAM_030,2026-01-23,Email Marketing,Native Ads,B2B,guaranteed,High-Intent,106397,1926,192,11.1,21378.6,49992.85,28614.25,233.85,0.0181,0.1
+CAM_031,2026-01-23,SEO Software,Native Ads,Enterprise,money back,High-Intent,21001,1511,193,4.88,7373.68,67267.23,59893.55,912.26,0.0719,0.1279
+CAM_032,2026-01-12,Social Media Tool,Display Ads,Retail,tips and tricks,Low-Intent,19547,309,11,2.47,763.23,4839.47,4076.24,634.08,0.0158,0.0376
+CAM_033,2026-01-12,Email Marketing,Social Ads,SaaS Companies,discount offer,High-Intent,15966,520,34,8.86,4607.2,11282.21,6675.01,244.88,0.0326,0.066
+CAM_034,2026-03-03,Sales Automation,Display Ads,B2C,order today,High-Intent,59849,1912,257,4.88,9330.56,71794.39,62463.83,769.45,0.0319,0.1346
+CAM_035,2026-01-04,AI Software,Display Ads,B2C,specifications,Low-Intent,25648,1947,78,5.57,10844.79,26090.27,15245.48,240.58,0.0759,0.0402
+CAM_036,2026-01-01,Sales Automation,Display Ads,Enterprise,browse catalog,Low-Intent,25365,272,11,4.57,1243.04,2044.4,801.36,164.47,0.0107,0.0406
+CAM_037,2026-03-09,Content Management,Native Ads,Retail,features list,Low-Intent,18430,693,11,1.39,963.27,5050.07,4086.8,524.26,0.0376,0.0173
+CAM_038,2026-02-07,Email Marketing,Search Ads,Retail,limited time,High-Intent,29810,994,136,7.64,7594.16,15097.82,7503.66,198.81,0.0333,0.1375
+CAM_039,2025-12-21,Content Management,Social Ads,B2B,tutorial,Low-Intent,14069,820,11,1.15,943.0,5044.06,4101.06,534.9,0.0583,0.0137
+CAM_040,2026-01-13,Content Management,Search Ads,B2C,best price,High-Intent,16920,1170,187,8.32,9734.4,18584.51,8850.11,190.92,0.0691,0.1605
+CAM_041,2026-01-20,CRM System,Display Ads,B2C,browse catalog,Low-Intent,7419,315,7,4.42,1392.3,3175.83,1783.53,228.1,0.0425,0.0244
+CAM_042,2026-02-01,Marketing Tools,Social Ads,Marketing Agencies,tips and tricks,Low-Intent,13172,645,13,5.58,3599.1,6052.56,2453.46,168.17,0.049,0.0209
+CAM_043,2026-01-20,Customer Support,Video Ads,B2B,best practices,Low-Intent,12641,543,15,1.13,613.59,4594.78,3981.19,748.84,0.043,0.0288
+CAM_044,2026-02-21,SEO Software,Display Ads,Startups,buy now,High-Intent,165769,1934,199,10.61,20519.74,18445.87,-2073.87,89.89,0.0117,0.1032
+CAM_045,2026-03-09,Project Management,Search Ads,SaaS Companies,specifications,Low-Intent,22114,1220,45,3.32,4050.4,21632.47,17582.07,534.08,0.0552,0.0376
+CAM_046,2026-01-27,Social Media Tool,Social Ads,Tech Companies,tutorial,Low-Intent,8216,302,21,1.13,341.26,8613.28,8272.02,2523.96,0.0368,0.0712
+CAM_047,2026-02-26,Content Management,Display Ads,Enterprise,guaranteed,High-Intent,7169,461,15,3.95,1820.95,5535.21,3714.26,303.97,0.0643,0.0333
+CAM_048,2026-02-02,SEO Software,Video Ads,Retail,learn more,Low-Intent,13807,496,12,4.32,2142.72,3883.58,1740.86,181.25,0.0359,0.0259
+CAM_049,2025-12-26,Analytics Dashboard,Video Ads,E-commerce,user guide,Low-Intent,2368,130,2,3.03,393.9,866.08,472.18,219.87,0.0549,0.0217
+CAM_050,2026-01-04,Sales Automation,Search Ads,B2B,buy now,High-Intent,40089,1872,84,2.08,3893.76,17937.7,14043.94,460.68,0.0467,0.0451
+CAM_051,2026-03-02,Social Media Tool,Social Ads,Enterprise,professional service,High-Intent,26499,936,159,1.37,1282.32,8706.84,7424.52,678.99,0.0353,0.1704
+CAM_052,2026-01-22,Marketing Tools,Social Ads,SaaS Companies,professional service,High-Intent,22370,1548,93,4.02,6222.96,6663.85,440.89,107.08,0.0692,0.0602
+CAM_053,2026-01-18,SEO Software,Search Ads,Retail,money back,High-Intent,15473,879,71,0.79,694.41,15387.7,14693.29,2215.94,0.0568,0.0816
+CAM_054,2026-01-22,Marketing Tools,Display Ads,Small Business,features list,Low-Intent,39248,1825,80,5.35,9763.75,28554.69,18790.94,292.46,0.0465,0.0439
+CAM_055,2026-02-21,Email Marketing,Video Ads,Tech Companies,read reviews,Low-Intent,17577,928,17,3.87,3591.36,8261.53,4670.17,230.04,0.0528,0.0192
+CAM_056,2026-01-28,Marketing Tools,Search Ads,B2B,money back,High-Intent,12991,598,83,2.5,1495.0,30465.72,28970.72,2037.84,0.046,0.1404
+CAM_057,2026-02-13,Marketing Tools,Search Ads,Retail,order today,High-Intent,20378,957,170,2.29,2191.53,9968.64,7777.11,454.87,0.047,0.178
+CAM_058,2026-02-04,SEO Software,Search Ads,E-commerce,best practices,Low-Intent,7268,513,34,4.51,2313.63,16691.57,14377.94,721.45,0.0706,0.0666
+CAM_059,2026-03-08,Analytics Dashboard,Search Ads,Startups,how to use,Low-Intent,10155,462,12,3.89,1797.18,3861.17,2063.99,214.85,0.0455,0.026
+CAM_060,2026-01-03,Email Marketing,Native Ads,SaaS Companies,learn more,Low-Intent,21453,1326,40,3.21,4256.46,12821.8,8565.34,301.23,0.0618,0.0309
+CAM_061,2026-02-18,Project Management,Native Ads,Marketing Agencies,order today,High-Intent,23258,646,139,10.62,6860.52,66958.98,60098.46,976.0,0.0278,0.2165
+CAM_062,2025-12-17,Analytics Dashboard,Native Ads,E-commerce,free shipping,High-Intent,25834,1898,183,2.49,4726.02,49861.5,45135.48,1055.04,0.0735,0.0965
+CAM_063,2026-01-05,CRM System,Video Ads,Small Business,tutorial,Low-Intent,7767,594,36,1.55,920.7,12470.31,11549.61,1354.44,0.0765,0.0622
+CAM_064,2026-02-11,CRM System,Video Ads,Enterprise,tutorial,Low-Intent,10116,576,21,2.58,1486.08,6341.69,4855.61,426.74,0.0569,0.0381
+CAM_065,2026-02-22,Social Media Tool,Social Ads,Marketing Agencies,read reviews,Low-Intent,4794,60,1,4.49,269.4,314.79,45.39,116.85,0.0125,0.0317
+CAM_066,2026-01-01,Project Management,Social Ads,B2C,tutorial,Low-Intent,10434,326,14,3.89,1268.14,1811.94,543.8,142.88,0.0312,0.0439
+CAM_067,2026-03-08,E-commerce Platform,Video Ads,Marketing Agencies,money back,High-Intent,15377,708,103,7.71,5458.68,43137.76,37679.08,790.26,0.046,0.1463
+CAM_068,2026-01-16,Social Media Tool,Display Ads,B2B,read reviews,Low-Intent,13777,822,36,4.42,3633.24,13562.42,9929.18,373.29,0.0597,0.0447
+CAM_069,2026-02-08,E-commerce Platform,Native Ads,SaaS Companies,compare prices,Low-Intent,27499,1210,69,4.82,5832.2,4509.73,-1322.47,77.32,0.044,0.0578
+CAM_070,2026-02-24,E-commerce Platform,Social Ads,SaaS Companies,best practices,Low-Intent,92228,1861,40,3.68,6848.48,8892.04,2043.56,129.84,0.0202,0.0216
+CAM_071,2026-01-25,CRM System,Display Ads,Enterprise,purchase online,High-Intent,38301,745,29,1.4,1043.0,11829.08,10786.08,1134.14,0.0195,0.0396
+CAM_072,2026-03-09,Social Media Tool,Social Ads,B2B,information,Low-Intent,4449,117,1,4.88,570.96,275.06,-295.9,48.18,0.0263,0.0125
+CAM_073,2025-12-11,Project Management,Search Ads,B2C,premium quality,High-Intent,14428,534,63,11.62,6205.08,12371.45,6166.37,199.38,0.037,0.119
+CAM_074,2026-03-03,Social Media Tool,Display Ads,Retail,purchase online,High-Intent,30330,1088,230,6.4,6963.2,51030.28,44067.08,732.86,0.0359,0.2122
+CAM_075,2026-01-03,Customer Support,Video Ads,Retail,discount offer,High-Intent,41178,1953,39,2.71,5292.63,9973.97,4681.34,188.45,0.0474,0.0201
+CAM_076,2025-12-28,Customer Support,Native Ads,Retail,premium quality,High-Intent,11868,700,145,4.3,3010.0,45386.57,42376.57,1507.86,0.059,0.2074
+CAM_077,2026-02-25,Email Marketing,Display Ads,Retail,sale items,High-Intent,16126,909,122,7.97,7244.73,46650.83,39406.1,643.93,0.0564,0.1348
+CAM_078,2025-12-10,Project Management,Social Ads,E-commerce,special offer,High-Intent,76352,1037,63,4.23,4386.51,4423.64,37.13,100.85,0.0136,0.0608
+CAM_079,2026-01-23,Analytics Dashboard,Native Ads,Tech Companies,information,Low-Intent,132794,1573,44,4.02,6323.46,17759.6,11436.14,280.85,0.0118,0.0281
+CAM_080,2025-12-31,Sales Automation,Native Ads,Startups,browse catalog,Low-Intent,30363,1794,93,3.63,6512.22,25195.11,18682.89,386.89,0.0591,0.0518
+CAM_081,2025-12-19,Sales Automation,Search Ads,Marketing Agencies,premium quality,High-Intent,40025,1463,174,11.29,16517.27,23989.96,7472.69,145.24,0.0366,0.1191
+CAM_082,2026-03-03,E-commerce Platform,Video Ads,Tech Companies,free shipping,High-Intent,131677,1976,276,6.26,12369.76,13821.6,1451.84,111.74,0.015,0.14
+CAM_083,2026-02-05,Social Media Tool,Social Ads,Enterprise,tips and tricks,Low-Intent,7162,222,1,2.15,477.3,236.83,-240.47,49.62,0.031,0.0063
+CAM_084,2025-12-10,SEO Software,Video Ads,B2B,sale items,High-Intent,17872,1143,88,6.64,7589.52,18282.83,10693.31,240.9,0.064,0.0778
+CAM_085,2026-02-26,Project Management,Video Ads,Tech Companies,information,Low-Intent,46161,1174,11,0.84,986.16,1659.68,673.52,168.3,0.0254,0.0099
+CAM_086,2026-02-23,Project Management,Display Ads,Startups,clearance sale,High-Intent,22628,1627,117,7.36,11974.72,51498.3,39523.58,430.06,0.0719,0.0725
+CAM_087,2026-02-16,Email Marketing,Video Ads,Retail,tutorial,Low-Intent,33634,1537,14,2.83,4349.71,4051.32,-298.39,93.14,0.0457,0.0095
+CAM_088,2026-02-13,Email Marketing,Search Ads,SaaS Companies,tips and tricks,Low-Intent,18429,1354,87,2.03,2748.62,42203.99,39455.37,1535.46,0.0735,0.0647
+CAM_089,2026-01-24,E-commerce Platform,Display Ads,Retail,limited time,High-Intent,9326,457,60,2.95,1348.15,16668.48,15320.33,1236.4,0.049,0.1316
+CAM_090,2026-01-20,Sales Automation,Search Ads,Enterprise,learn more,Low-Intent,10315,518,34,4.86,2517.48,11744.83,9227.35,466.53,0.0502,0.0666
+CAM_091,2026-02-13,Sales Automation,Native Ads,Small Business,buy now,High-Intent,4554,127,21,7.32,929.64,10078.4,9148.76,1084.12,0.0279,0.168
+CAM_092,2026-02-11,AI Software,Search Ads,Marketing Agencies,learn more,Low-Intent,40701,1064,68,1.39,1478.96,28422.31,26943.35,1921.78,0.0261,0.064
+CAM_093,2026-01-14,Project Management,Video Ads,Tech Companies,tutorial,Low-Intent,12055,657,7,0.9,591.3,2145.31,1554.01,362.81,0.0545,0.0109
+CAM_094,2025-12-26,Email Marketing,Video Ads,E-commerce,how to use,Low-Intent,52713,1587,35,1.4,2221.8,12166.44,9944.64,547.59,0.0301,0.0224
+CAM_095,2026-01-02,Sales Automation,Video Ads,B2C,free shipping,High-Intent,22005,1366,204,3.07,4193.62,33549.12,29355.5,800.0,0.0621,0.1494
+CAM_096,2026-02-07,Project Management,Search Ads,Small Business,instant delivery,High-Intent,24242,808,97,9.33,7538.64,32632.33,25093.69,432.87,0.0333,0.1203
+CAM_097,2026-01-28,CRM System,Social Ads,Tech Companies,tutorial,Low-Intent,50602,1395,38,2.22,3096.9,15413.61,12316.71,497.71,0.0276,0.0277
+CAM_098,2026-02-25,Customer Support,Native Ads,Marketing Agencies,discount offer,High-Intent,27937,1275,196,7.77,9906.75,84240.98,74334.23,850.34,0.0456,0.1538
+CAM_099,2026-03-08,Customer Support,Display Ads,Tech Companies,purchase online,High-Intent,10561,309,67,10.56,3263.04,15024.06,11761.02,460.43,0.0293,0.2191
+CAM_100,2026-01-02,E-commerce Platform,Native Ads,B2B,premium quality,High-Intent,26806,1498,200,3.48,5213.04,62473.15,57260.11,1198.4,0.0559,0.134

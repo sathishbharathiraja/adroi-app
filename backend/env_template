@@ -1,0 +1,18 @@
+# AdROI | Cost-Aware AI Environment Configuration
+# Copy this file to .env and fill in your actual values
+
+# Gemini API Key for Cost-Aware Ad Generation
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# Environment
+ENV=development
+
+# Database Configuration (if needed in production)
+# DATABASE_URL=sqlite:///./adroi.db
+
+# API Configuration
+API_HOST=0.0.0.0
+API_PORT=8081
+
+# Frontend Configuration
+FRONTEND_URL=http://localhost:5173
